@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey folks, I'm AzureForest87 🛠️
 
-<!--
-**AzureForest87/AzureForest87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · JavaScript & React
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a build engineer. Keep calm and refactor. Based in Kuala Lumpur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Elixir, Rust, Go & Docker, TypeScript & React, Python.
+
+**What do you do outside of code?**
+Big on home labs. Weekends are for side projects and long walks.
+
+**Which languages do you speak?**
+Native Indonesian, conversational Danish.
+
+**What are you working on right now?**
+Learning Zig and C#; Building an open-source library.
+
+_That's all for now — have a great day._
